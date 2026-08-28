@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: rallyup
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SEED_DEMO
+        value: "true"
+      - key: DATA_DIR
+        value: ./data
+      - key: JWT_SECRET
+        generateValue: true
